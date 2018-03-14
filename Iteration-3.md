@@ -13,15 +13,15 @@
 ## Planning
 
  
-| Planning        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
+## Implementation
+
+| Implementation        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
 | ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
-| 1.1 - Planning        | Vision Document                  |            | Finished | 40 | 40
-| 1.1 - Planning        | Project Plan                  |            | Finished | 5                          | 5                     |
-| 1.1 - Planning        | Timelog                 |            | Finished | 40 | 40
+| 3.1 - Implementation        | Implement use case 3 "Add Book"                 |            | Finished | 40 | 40
+| 3.1 - Implementation        | Implement use case 4 "Edit Book"                 |            | Finished | 40 | 40
 |                    |                                                        |            |          | Total time      | 165 minutes    
 
 ### Reflection : 
-
 ## Other
 
  
