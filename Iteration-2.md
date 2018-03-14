@@ -10,16 +10,22 @@
 
 ## Time Log 
 
-## Design, Analysis
-
+## Analysis & Design
  
-| Planning        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
+| Analysis & Design        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
 | ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
-| 1.1 - Planning        | Vision Document                  |            | Finished | 40 | 40
-| 1.1 - Planning        | Project Plan                  |            | Finished | 5                          | 5                     |
-| 1.1 - Planning        | Timelog                 |            | Finished | 40 | 40
-|                    |                                                        |            |          | Total time      | 165 minutes    
+| 2.1 - Analysis         | Identify use cases to implement for a full system                  |            | Finished | 5 | 5
+| 2.1 - Analysis         | Create use case diagram                  |            | Finished | 60                          | 60  
+| 2.1 - Analysis         | Document use cases in detail(text)                  |            | Finished | 60                          | 60     
+| 2.1 - Analysis         | Create Activity digrams for use cases                  |            | Finished | 60                          | 60    
+| 2.2 - Design         | Create Sequence Diagram for View Book                  |            | Finished | 180                          | 180  
+| 2.2 - Design         | Create Sequence Diagram for Delete Book                  |            | Finished | 180                          | 180                            |                     |                          |                    |
+| 2.2 - Design         | Create Sequence Diagram for Edit Book                  |            | Finished | 180                          | 180                            |                     |                          |                    |
+| 2.2 - Design         | Create Sequence Diagram for Add Book                  |            | Finished | 180                          | 180                            |                     |                          |                    |
+|                   |
+|                    |                                                        |            |          | Total time      | 160 minutes    
 
+### Reflection : 
 ### Reflection : 
 
 ## Other
