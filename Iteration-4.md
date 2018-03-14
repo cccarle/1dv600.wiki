@@ -10,16 +10,14 @@
 
 ## Time Log 
 
-## Planning
+## Testing
 
- 
-## Implementation
-
-| Implementation        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
+| Testing        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
 | ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
-| 3.1 - Implementation        | Implement use case 3 "Add Book"                 |            | Finished | 40 | 40
-| 3.1 - Implementation        | Implement use case 4 "Edit Book"                 |            | Finished | 40 | 40
-|                    |                                                        |            |          | Total time      | 165 minutes    
+| 4.1 - Testing        | Write Test Plan                  |            | Finished | 20 | 20
+| 4.1 - Testing        | Write Manual Test Cases                  |            | Finished | 20 | 20
+| 4.1 - Testing        | Create Unit Tests                  |            | Finished | 20 | 20
+|                    |                                                        |            |          | Total time      | 20 minutes    
 
 ### Reflection : 
 ## Other
