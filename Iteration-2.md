@@ -25,8 +25,6 @@
 |                   |
 |                    |                                                        |            |          | Total time      | 160 minutes    
 
-### Reflection : 
-
 ## Other
 
  
