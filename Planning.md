@@ -4,9 +4,19 @@
 | Carl Ejnarsson | Programmer, Project Manager, tester, testdesigner | 1 year of programming |
 
 ## Goals
-| Stakeholders              | Programmer                       |Status                                      |
+|       Iteration        |       Taks to be completed in Iteration                |Status                                      |
 | ----------------- | -------------------------- | ------------------------------------------------|
-| Fully functional and tested CRUD application | Well document and implemented functionallity for a crud application  | not yet initilex |
+| Iteration 1 - Planning | Create a plan for each iterations, create vision & projectplan| fulfilled
+ |  | |
+| Iteration 2 - Analysis & Design | Identify requirements and design how to implement| fulfilled
+  |  | |
+| Iteration 3 - Implementing  | Implement the identified use cases from iteration 2|  fulfilled
+ |  | |
+| Iteration 4 - Testing  | Create a test plan that test the application, create test and run theme | fulfilled
+
+
+
+
 
 
 ## Time plan
@@ -19,7 +29,7 @@
 |     |                |           |                                            |                          |               |
 | 11    | Implementing        | 3         | Implementing                                     | 1, 2                     | Finished |
 |    |                |           |                                            |                          |               |
-| 11   | Testing   | 4         | Testing                      | 1, 2, 3                  | Not initiated |
+| 11   | Testing   | 4         | Testing                      | 1, 2, 3                  | Finished |
 
 
 ## Time Log 
