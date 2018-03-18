@@ -16,12 +16,7 @@
  |  | |
 | Iteration 4 - Testing  | Create a test plan that test the application, create test and run theme | fulfilled
 
-
-
-
-
-
-## Time plan
+## Mile Stones
 
 | Week | Milestone      | Iteration | Activities                                 | Requirements (iteration) | Status        |
 | :--: | -------------- | :-------- | ------------------------------------------ | ------------------------ | ------------- |
@@ -33,8 +28,20 @@
 |    |                |           |                                            |                          |               |
 | 11   | Testing   | 4         | Testing                      | 1, 2, 3                  | Finished |
 
+## Time Plan
+|       Iteration        |      Estimated time (minutes)               | Actual Time (minutes)                                      |
+| ----------------- | -------------------------- | ------------------------------------------------|
+| Iteration 1 - Planning | 300 | 300
+ |  | |
+| Iteration 2 - Analysis & Design | 900| 900
+  |  | |
+| Iteration 3 - Implementing  | 600|  1200
+ |  | |
+| Iteration 4 - Testing  | 600 | 1000
 
-### Reflection : 
+
+## Note
+ I have also already decided to keep going with a iteration until it´s goals are fulfilled, i think the iterations depends so much on each other that if one iterations goals not completed they other will suffer for that and not be good or completed as planned.
 
 ## Other
 
