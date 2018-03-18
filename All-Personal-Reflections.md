@@ -32,3 +32,10 @@ Be specific in the test plan, analyze as much as possible HOW to test. estimate 
 #### Reflection & Evaluation for this Iteration
 The testing process has been a learning experience since i before have no experience with testing. Manual test cases was easy to understand and implement. Unit test was also quite easy to understand and implement. With the API testing i had a real tough time to figure out how to test it, then read a lot about how to test API and come up with that POSTMAN was a popular way of doing it. Had some time learning how to use postman, but when that was done the testing went well. 
 
+### Reflections & Evaluation After Completing The System
+
+The system has meet its requirements , the documentation is done. And i feel quite proud of myself, i have learned so much in this assignment. I have never been “throwed in” to a system to work with, i have never done testing before and almost no documentation to be honest. 
+It's been an eye opener about how much time everything takes, and that you have to estimate time high. But my time estimation for each iteration was almost good except on iteration#3, the implementation took much longer than i thought and i was stuck for hours without producing anything, it was hard and i bit frustrating, but i decided to keep working with that iteration cause otherwise the systems requirements was not going to be met in the end.
+
+To sum up it i think this is a really good way to introduce the real working life, to be given a half-finished system
+
