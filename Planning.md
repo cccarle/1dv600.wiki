@@ -39,6 +39,10 @@
  |  | |
 | Iteration 4 - Testing  | 600 | 630
 
+## Total time
+| Time ( minutes)             | 
+| ----------------- | 
+| 2333 | 
 
 ## Note/ Decision
  I have also already decided to keep going with a iteration until it´s goals are fulfilled, i think the iterations depends so much on each other that if one iterations goals not completed they other will suffer for that and not be good or completed as planned.
@@ -48,6 +52,6 @@
  
 | Other        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
 | ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
-| 3.5 - Documentation        | Write short reflections                 |            | Finished | 20 | 20
+| 1 - Documentation        | Write short reflections                 |            | Finished | 20 | 20
 |                    |                                                        |            |          | Total time      | 20 minutes    
 
