@@ -1,4 +1,4 @@
-## Iteration 2 Planning
+## Iteration 1 Planning
 
 
 ## Resources
