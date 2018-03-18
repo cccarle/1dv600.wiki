@@ -51,3 +51,22 @@
 | 4 - Implementation        | Implement Add Book                 |    1  ,  Sequence Diagram add Book         | Finished | 800                          | 700     
 |                   |
 |                    |                                                        |            |          | Total time      | 1611 minutes    
+
+## Testing
+ 
+| Testing        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
+| ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
+| 1. - Testing        | Create Test Plan                 |       Iteration #2 , #3     | Finished | 60 | 120
+|                   |
+| 1.1 - Testing        | Manual test cases for List Books                 |       1     | Finished | 60 | 80
+| 1.2 - Testing        | Manual test cases for Delete Books                 |       1     | Finished | 60 | 30
+| 1.3 - Testing        | Manual test cases for Edit Books                 |       1     | Finished | 30 | 30
+| 1.4 - Testing        | Manual test cases for Add Books                 |       1     | Finished | 25 | 20
+| 2 - Testing        | Create Unit Tests for getBooks() Requirement 5             |       1     | Finished | 60 | 60
+| 2.1 - Testing        | Create Unit Tests for turnBookObjectToXml() Requirement 6             |       1     | Finished | 60 | 50
+| 3. - Testing        | Test your API method GetBooksResources response to system            |       1     | Finished | 120 | 100
+| 3.1 - Testing        | Test your API method GetBookResources response to system            |       1     | Finished | 30 | 30
+| 3.2 - Testing        | Test your API method EditBookResources response to system            |       1     | Finished | 30 | 30
+| 3.3 - Testing        | Test your API method AddBookResources response to system            |       1     | Finished | 30 | 30
+| 3.4 - Testing        | Test your API method RemoveBookResources response to system            |       1     | Finished | 30 | 30
+|                    |                                                        |            |          | Total time      | 610 minutes    
