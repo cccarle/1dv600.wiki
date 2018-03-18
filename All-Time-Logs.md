@@ -34,3 +34,20 @@
 | 2.3 - Design         | Create Sequence Diagram for Add Book                  |      1, 1.1, 1.2, 1.3       | Finished | 120                          | 100                            |                     |                          |                    |
 |                   |
 |                    |                                                        |            |          | Total time      | 885 minutes    
+
+## Implementation
+ 
+| Analysis & Design        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
+| ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
+| 1. - Implementation        | Implement View Book List                 |       Sequence Diagram View Book List     | Finished | 60 | 31
+| 1.1 - Implement View Book List       | Implement getBooks()                 |            | Finished | 20 | 10
+| 1.2 - Implement View Book List        | read the XML-file LibraryDAO.readxmlfile                |            | Finished | 20 | 20
+| 1.3 - Implement View Book List        | Convert it to JSON                 |            | Finished | 1 | 1
+| 2. - Implementation        | Implement Delete Book                     |    1  ,  Sequence Diagram Delete Book List      | Finished | 50   | 80
+| 2.1 - Implement Delete Book        | findID()                    |    1       | Finished | 10                          | 10                         | 10  
+| 2.2 - Implement Delete Book        | libraryDAO.writeXML-file ()                    |    1       | Finished | 10                          | 10                         | 10  
+| 2.3 - Implement Delete Book        | keepXMLStructor ()                    |    1       | Finished | 10                          | 60                         | 10  
+| 3 - Implementation         |Implement Edit Delete Book                  |    1  ,  Sequence Diagram Edit Book       | Finished | 80                          | 800
+| 4 - Implementation        | Implement Add Book                 |    1  ,  Sequence Diagram add Book         | Finished | 800                          | 700     
+|                   |
+|                    |                                                        |            |          | Total time      | 1611 minutes    
