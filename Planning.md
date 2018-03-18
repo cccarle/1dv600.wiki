@@ -90,6 +90,6 @@ Had some issue about what to include in the testplan, how to structure it. Test 
  
 | Other        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
 | ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
-| 3.5 - Testing        | Write short reflections                 |            | Finished | 20 | 20
+| 3.5 - Documentation        | Write short reflections                 |            | Finished | 20 | 20
 |                    |                                                        |            |          | Total time      | 20 minutes    
 
