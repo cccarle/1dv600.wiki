@@ -39,10 +39,10 @@
  |  | |
 | Iteration 4 - Testing  | 600 | 630
 
-## Total time
-| Time ( minutes)             | 
-| ----------------- | 
-| 2333 | 
+## Total Time For The Project
+| Estimated time (minuets)  | Actual time (minuets)                       | notes                                      |
+| ----------------- | -------------------------- | ------------------------------------------------|
+| 2400 | 3326 |  |
 
 ## Note/ Decision
  I have also already decided to keep going with a iteration until it´s goals are fulfilled, i think the iterations depends so much on each other that if one iterations goals not completed they other will suffer for that and not be good or completed as planned.
