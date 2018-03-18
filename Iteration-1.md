@@ -32,8 +32,6 @@
 | 1.2 - Planning        | Timelog                 |            | Finished | 20 | 20
 |                    |                                                        |            |          | Total time      | 90 minutes    
 
-### Reflection : 
-
 ## Other
 
  
@@ -42,3 +40,7 @@
 | 2 - Documentation        | Write short reflections                 |            | Finished | 20 | 20
 |                    |                                                        |            |          | Total time      | 20 minutes    
 
+## Reflection & Evaluation for this Iteration
+
+## To Next Iteration 
+Since this iteration was just documentation, the best thing to take to next iteration is to have the vision and project plan back in mind when starting to design and analyze, think that they will have to match the vision of the project. also, be sure to keep track with the time log.
