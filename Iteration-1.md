@@ -39,6 +39,6 @@
  
 | Other        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
 | ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
-| 2 - Planning        | Write short reflections                 |            | Finished | 20 | 20
+| 2 - Documentation        | Write short reflections                 |            | Finished | 20 | 20
 |                    |                                                        |            |          | Total time      | 20 minutes    
 
