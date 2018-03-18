@@ -70,3 +70,9 @@
 | 3.3 - Testing        | Test your API method AddBookResources response to system            |       1     | Finished | 30 | 30
 | 3.4 - Testing        | Test your API method RemoveBookResources response to system            |       1     | Finished | 30 | 30
 |                    |                                                        |            |          | Total time      | 610 minutes    
+
+
+## Total time in project
+| Time (minuets)              | 
+| ----------------- | 
+| 3326 | 
