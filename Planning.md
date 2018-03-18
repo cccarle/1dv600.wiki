@@ -31,16 +31,16 @@
 ## Time Plan
 |       Iteration        |      Estimated time (minutes)               | Actual Time (minutes)                                      |
 | ----------------- | -------------------------- | ------------------------------------------------|
-| Iteration 1 - Planning | 300 | 300
+| Iteration 1 - Planning | 300 | 160
  |  | |
-| Iteration 2 - Analysis & Design | 900| 900
+| Iteration 2 - Analysis & Design | 900 | 905
   |  | |
-| Iteration 3 - Implementing  | 600|  1200
+| Iteration 3 - Implementing  | 600|  1631
  |  | |
-| Iteration 4 - Testing  | 600 | 1000
+| Iteration 4 - Testing  | 600 | 630
 
 
-## Note
+## Note/ Decision
  I have also already decided to keep going with a iteration until it´s goals are fulfilled, i think the iterations depends so much on each other that if one iterations goals not completed they other will suffer for that and not be good or completed as planned.
 
 ## Other
