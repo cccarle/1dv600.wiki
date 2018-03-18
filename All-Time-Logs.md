@@ -1,6 +1,6 @@
 ## Time Log 
 
-## Planning
+## Iteration #1 Planning
 
  
 | Planning        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
@@ -11,7 +11,7 @@
 |                    |                                                        |            |          | Total time      | 90 minutes    
 
 
-## Analysis & Design
+## Iteration #2 Analysis & Design
  
 | Analysis & Design        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
 | ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
@@ -35,7 +35,7 @@
 |                   |
 |                    |                                                        |            |          | Total time      | 885 minutes    
 
-## Implementation
+## Iteration #3 Implementation
  
 | Analysis & Design        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
 | ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
@@ -52,7 +52,7 @@
 |                   |
 |                    |                                                        |            |          | Total time      | 1611 minutes    
 
-## Testing
+## Iteration #4 Testing
  
 | Testing        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
 | ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
