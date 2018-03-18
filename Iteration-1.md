@@ -27,9 +27,9 @@
  
 | Planning        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
 | ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
-| 1.1 - Planning        | Vision Document                  |            | Finished | 40 | 40
+| 1 - Planning        | Vision Document                  |            | Finished | 40 | 40
 | 1.1 - Planning        | Project Plan                  |            | Finished | 30                          | 30                     |
-| 1.1 - Planning        | Timelog                 |            | Finished | 20 | 20
+| 1.2 - Planning        | Timelog                 |            | Finished | 20 | 20
 |                    |                                                        |            |          | Total time      | 90 minutes    
 
 ### Reflection : 
@@ -39,6 +39,6 @@
  
 | Other        | Assignment                                             | Dependency | Status   | Estimated time (minutes)  | Actual time (minutes) |
 | ------------------ | -------------------------------------------------------| ---------- | -------: | ------------------------: | --------------------: |
-| 3.5 - Testing        | Write short reflections                 |            | Finished | 20 | 20
+| 2 - Planning        | Write short reflections                 |            | Finished | 20 | 20
 |                    |                                                        |            |          | Total time      | 20 minutes    
 
